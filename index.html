@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Malawi Airlines | Home</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+
+        body {
+            background-color: #111111;
+        }
+
+        .carousel-item img {
+            height: 500px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .carousel-item {
+            position: relative;
+        }
+
+        .carousel-item::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+        }
+
+        .carousel-caption {
+            z-index: 2;
+            top: 50%;
+            bottom: auto;
+            transform: translateY(-50%);
+        }
+
+        .section-title {
+            color: #F28C00;
+        }
+
+        .travel-card {
+            background-color: #1b1b1b;
+            border: 1px solid #F28C00;
+        }
+
+        .travel-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .orange-btn {
+            background-color: #F28C00;
+            color: #111111;
+            font-weight: bold;
+        }
+
+        .orange-btn:hover {
+            background-color: #d97800;
+            color: #ffffff;
+        }
+
+        /* Social Media Icons */
+
+        .social-icons .social-link {
+            color: white;
+            font-size: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons .social-link:hover {
+            color: #F28C00;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg"
+         style="background-color: #F28C00;">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-dark"
+               href="index.html">
+
+                MALAWI AIRLINES
+
+            </a>
+
+            <button class="navbar-toggler bg-dark" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- HOME DROPDOWN -->
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle text-dark fw-bold"
+                           href="index.html"
+                           id="homeDropdown"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+
+                            Home
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="index.html">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="destinations.html">
+                                    Explore Destinations
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- ABOUT US DROPDOWN -->
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle text-dark"
+                           href="about.html"
+                           id="aboutDropdown"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+
+                            About Us
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="about.html">
+                                    About Malawi Airlines
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="services.html">
+                                    Our Services
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark"
+                           href="destinations.html">Destinations</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark"
+                           href="flights.html">Flights</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark"
+                           href="services.html">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark"
+                           href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <section>
+
+        <div id="welcomeCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="3000">
+
+            <div class="carousel-indicators">
+
+                <button type="button"
+                        data-bs-target="#welcomeCarousel"
+                        data-bs-slide-to="0"
+                        class="active"></button>
+
+                <button type="button"
+                        data-bs-target="#welcomeCarousel"
+                        data-bs-slide-to="1"></button>
+
+                <button type="button"
+                        data-bs-target="#welcomeCarousel"
+                        data-bs-slide-to="2"></button>
+
+            </div>
+
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <img src="four.PNG"
+                         class="d-block w-100"
+                         alt="Malawi Airlines">
+
+                    <div class="carousel-caption">
+
+                        <h1 class="display-3 fw-bold text-white">
+
+                            WELCOME TO
+                            <span style="color: #F28C00;">
+                                MALAWI AIRLINES
+                            </span>
+
+                        </h1>
+
+                        <p class="lead text-white">
+
+                            Connecting Malawi to the world through
+                            comfortable and reliable air travel.
+
+                        </p>
+
+                        <a href="destinations.html"
+                           class="btn orange-btn btn-lg mt-3">
+
+                            Discover More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="carousel-item">
+
+                    <img src="three.PNG"
+                         class="d-block w-100"
+                         alt="Explore the world">
+
+                    <div class="carousel-caption">
+
+                        <h1 class="display-3 fw-bold text-white">
+
+                            EXPLORE THE WORLD
+
+                        </h1>
+
+                        <p class="lead text-white">
+
+                            Experience comfortable journeys
+                            with Malawi Airlines.
+
+                        </p>
+
+                        <a href="destinations.html"
+                           class="btn orange-btn btn-lg mt-3">
+
+                            Discover More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="carousel-item">
+
+                    <img src="two.PNG"
+                         class="d-block w-100"
+                         alt="Travel with Malawi Airlines">
+
+                    <div class="carousel-caption">
+
+                        <h1 class="display-3 fw-bold text-white">
+
+                            YOUR JOURNEY BEGINS HERE
+
+                        </h1>
+
+                        <p class="lead text-white">
+
+                            Connecting people, places and opportunities.
+
+                        </p>
+
+                        <a href="destinations.html"
+                           class="btn orange-btn btn-lg mt-3">
+
+                            Discover More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#welcomeCarousel"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#welcomeCarousel"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section class="container py-5">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-8">
+
+                <h2 class="section-title fw-bold">
+
+                    Discover the World with Us
+
+                </h2>
+
+                <p class="text-white">
+
+                    Explore new places, discover exciting destinations
+                    and learn more about air travel with Malawi Airlines.
+                    Your journey begins here.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4 text-md-end">
+
+                <a href="about.html"
+                   class="btn orange-btn">
+
+                    About Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="container pb-5">
+
+        <h2 class="section-title text-center fw-bold mb-4">
+
+            Explore New Destinations
+
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card travel-card text-white h-100">
+
+                    <img src="six.PNG"
+                         class="card-img-top"
+                         alt="Lilongwe">
+
+                    <div class="card-body">
+
+                        <h5 class="section-title">
+
+                            Lilongwe
+
+                        </h5>
+
+                        <p class="card-text">
+
+                            Discover the capital city of Malawi and
+                            its beautiful surroundings.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card travel-card text-white h-100">
+
+                    <img src="seven.PNG"
+                         class="card-img-top"
+                         alt="Johannesburg">
+
+                    <div class="card-body">
+
+                        <h5 class="section-title">
+
+                            Johannesburg
+
+                        </h5>
+
+                        <p class="card-text">
+
+                            Explore one of South Africa's exciting
+                            urban destinations.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card travel-card text-white h-100">
+
+                    <img src="eight.PNG"
+                         class="card-img-top"
+                         alt="Nairobi">
+
+                    <div class="card-body">
+
+                        <h5 class="section-title">
+
+                            Nairobi
+
+                        </h5>
+
+                        <p class="card-text">
+
+                            Discover the vibrant city of Nairobi
+                            and its attractions.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="text-center mt-4">
+
+            <a href="destinations.html"
+               class="btn orange-btn">
+
+                View All Destinations
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="py-5" style="background-color: #1b1b1b;">
+
+        <div class="container">
+
+            <h2 class="section-title text-center fw-bold mb-4">
+
+                Explore Our Services
+
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="p-4 text-center h-100">
+
+                        <h4 class="section-title">
+
+                            Flight Information
+
+                        </h4>
+
+                        <p class="text-white">
+
+                            Find useful information about flights
+                            and travel planning.
+
+                        </p>
+
+                        <a href="flights.html"
+                           class="btn orange-btn">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="p-4 text-center h-100">
+
+                        <h4 class="section-title">
+
+                            Travel Services
+
+                        </h4>
+
+                        <p class="text-white">
+
+                            Learn about the services available
+                            to passengers.
+
+                        </p>
+
+                        <a href="services.html"
+                           class="btn orange-btn">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="p-4 text-center h-100">
+
+                        <h4 class="section-title">
+
+                            Customer Support
+
+                        </h4>
+
+                        <p class="text-white">
+
+                            Contact us for assistance and
+                            general enquiries.
+
+                        </p>
+
+                        <a href="contact.html"
+                           class="btn orange-btn">
+
+                            Contact Us
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <section class="footer-section bg-secondary">
+
+        <footer class="text-center text-white py-4">
+
+            <p class="mb-3 fw-semibold">
+
+                Talk to Us through the following links
+
+            </p>
+
+
+            <div class="social-icons mb-4">
+
+                <a href="https://facebook.com/"
+                   class="social-link mx-2"
+                   aria-label="Facebook"
+                   target="_blank">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="https://github.com/"
+                   class="social-link mx-2"
+                   aria-label="GitHub"
+                   target="_blank">
+                    <i class="bi bi-github"></i>
+                </a>
+
+                <a href="https://tiktok.com/"
+                   class="social-link mx-2"
+                   aria-label="TikTok"
+                   target="_blank">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+
+                <a href="https://twitter.com/"
+                   class="social-link mx-2"
+                   aria-label="Twitter"
+                   target="_blank">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+                <a href="https://whatsapp.com/"
+                   class="social-link mx-2"
+                   aria-label="WhatsApp"
+                   target="_blank">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+
+                <a href="https://youtube.com/"
+                   class="social-link mx-2"
+                   aria-label="YouTube"
+                   target="_blank">
+                    <i class="bi bi-youtube"></i>
+                </a>
+
+            </div>
+
+
+            <h5 style="color: #F28C00;">
+
+                MALAWI AIRLINES
+
+            </h5>
+
+            <p class="mb-1">
+
+                Connecting Malawi to the World.
+
+            </p>
+
+            <small>
+
+                @2026 Malawi Airlines. All rights reserved.
+
+            </small>
+
+        </footer>
+
+    </section>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
